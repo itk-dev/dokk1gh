@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.9.4] - 2026-12-04
+
+* [PR-32](https://github.com/itk-dev/dokk1gh/pull/32)
+  Converted markup to string in `mailto:` template
+
 ## [1.9.3] - 2026-11-23
 
 * Applied security updates
@@ -83,7 +88,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * Security update.
 
-[Unreleased]: https://github.com/itk-dev/dokk1gh/compare/1.9.3...HEAD
+[Unreleased]: https://github.com/itk-dev/dokk1gh/compare/1.9.4...HEAD
+[1.9.4]: https://github.com/itk-dev/dokk1gh/compare/1.9.3...1.9.4
 [1.9.3]: https://github.com/itk-dev/dokk1gh/compare/1.9.2...1.9.3
 [1.9.2]: https://github.com/itk-dev/dokk1gh/compare/1.9.1...1.9.2
 [1.9.1]: https://github.com/itk-dev/dokk1gh/compare/1.9.0...1.9.1
