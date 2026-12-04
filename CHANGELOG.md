@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+* [PR-32](https://github.com/itk-dev/dokk1gh/pull/32)
+  Converted markup to string in `mailto:` template
+
 ## [1.9.3] - 2026-11-23
 
 * Applied security updates
